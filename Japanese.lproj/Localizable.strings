@@ -1,0 +1,245 @@
+/* Zoom popup entry */
+"10%" = "10%";
+
+/* Zoom popup entry */
+"800%" = "800%";
+
+/* Zoom popup entry */
+"50%" = "50%";
+
+/* Zoom popup entry */
+"128%" = "128%";
+
+/* Zoom popup entry */
+"75%" = "75%";
+
+/* Zoom popup entry */
+"25%" = "25%";
+
+/* Zoom popup entry */
+"400%" = "400%";
+
+/* Zoom popup entry */
+"1600%" = "1600%";
+
+/* Zoom popup entry */
+"200%" = "200%";
+
+/* Zoom popup entry */
+"100%" = "100%";
+
+/* Button choice which allows the user to abort the save of a document which is being closed. */
+"Don't Save" = "保存しない";
+
+/* Title of alert indicating file couldn't be reverted */
+"Couldn't Revert" = "元に戻せません";
+
+/* Menu item to make the current document rich text */
+"&Make Rich Text" = "&リッチテキストにする";
+
+/* Name of new, untitled document */
+"UNTITLED" = "名称未設定";
+
+/* Menu item to cause text to be laid out to the size of the currently selected page type */
+"&Wrap to Page" = "&ページで折り返す";
+
+/* Title of save and alert panels when saving RTFD */
+"Save RTFD" = "RTFD で保存";
+
+/* Message confirming revert of specified document name. */
+"Revert to saved version of %@?" = "%@ を保存版に戻しますか?";
+
+/* Title of save and alert panels when saving RTF */
+"Save RTF" = "RTF で保存";
+
+/* Question asked of user when he/she tries to close a window containing an unsaved document. */
+"Document has been edited. Save?" = "書類は編集されています。保存しますか?";
+
+/* Message indicating file couldn't be reverted. */
+"Couldn't revert to saved version of %@." = "%@ を保存版に戻せませんでした。";
+
+/* Menu item to cause text to be laid out to size of the window */
+"&Wrap to Window" = "&ウインドウで折り返す";
+
+/* Title of save and alert panels when saving plain text */
+"Save Plain Text" = "標準テキストで保存";
+
+/* Encoding popup entry indicating default encoding */
+"Default" = "デフォルト";
+
+/* Title of alert indicating file couldn't be opened */
+"File system error" = "ファイルシステムエラー";
+
+/* Button choice which allows the user to save the document. */
+"Save" = "保存";
+
+/* Message indicating document couldn't be saved under the given name. */
+"Couldn't save document as %@." = "書類を %@ として保存できませんでした。";
+
+/* Message indicating file couldn't be opened. */
+"Couldn't open file %@." = "ファイル %@ を開けませんでした。";
+
+/* Button choice allowing user to cancel. */
+"Cancel" = "キャンセル";
+
+/* Menu item to disallow hyphenation in the document */
+"Disallow &Hyphenation" = "&ハイフネーションを禁止";
+
+/* Menu item to allow hyphenation in the document */
+"Allow &Hyphenation" = "&ハイフネーションを許可";
+
+/* Title of alert confirming Make Plain Text */
+"Make Plain Text" = "標準テキストにする";
+
+/* Contents of alert panel informing user that the file's string encoding needs to be changed */
+"Document can no longer be saved using its original %@ encoding. Please choose another encoding (%@ is one possibility)." = "この書類は元の %@ エンコーディングでは保存できなくなりました。別のエンコーディングを選んでください (%@ など)。";
+
+/* Message confirming Make Plain Text */
+"Convert document to plain text? This will lose fonts, colors, and other text attribute settings." = "書類を標準テキストに変換しますか? フォントやカラーなどのテキスト属性は失われます。";
+
+/* Menu item to make the current document plain text */
+"&Make Plain Text" = "&標準テキストにする";
+
+/* Title of alert confirming revert */
+"Revert" = "元に戻す";
+
+/* Button allowing user to abort opening multiple files after one couldn't be opened */
+"Abort" = "中止";
+
+/* OK. */
+"OK" = "OK";
+
+/* Title of alert panel which comes when the user tries to quit or close a window containing an unsaved document. */
+"Close" = "閉じる";
+
+/* Version string.  %s is replaced by the version number. */
+"Release 4 (v%s)" = "Release 4 (v%s)";
+
+/* Button choice allowing user to cancel. */
+"Cancel" = "キャンセル";
+
+/* Title of alert panel which comes up when user chooses Quit and there are unsaved documents. */
+"Quit" = "終了";
+
+/* Message in the alert panel which comes up when user chooses Quit and there are unsaved documents. */
+"You have unsaved documents." = "保存していない書類があります。";
+
+/* Choice (on a button) given to user which allows him/her to review all unsaved documents if he/she quits the application without saving them all first. */
+"Review Unsaved" = "未保存を確認";
+
+/* Choice (on a button) given to user which allows him/her to quit the application even though there are unsaved documents. */
+"Quit Anyway" = "終了する";
+
+/* Text in the gorms, translated when they are loaded (TELocalize.m),
+   and the Undo, Redo and Couldn't Save of the code. */
+"TextEdit" = "TextEdit";
+"Info" = "情報";
+"Info Panel..." = "情報パネル...";
+"Preferences..." = "環境設定...";
+"Help..." = "ヘルプ...";
+"Document" = "書類";
+"New" = "新規";
+"Open..." = "開く...";
+"Open Recent" = "最近使った書類";
+"Clear List" = "リストを消去";
+"Save..." = "保存...";
+"Save As..." = "別名で保存...";
+"Save To..." = "書き出し...";
+"Save All" = "すべてを保存";
+"Revert To Saved" = "保存版に戻す";
+"Reread" = "再読み込み";
+"Edit" = "編集";
+"Cut" = "カット";
+"Copy" = "コピー";
+"Paste" = "ペースト";
+"Delete" = "削除";
+"Select All" = "すべてを選択";
+"Find" = "検索";
+"Find Panel..." = "検索パネル...";
+"Find Next" = "次を検索";
+"Find Previous" = "前を検索";
+"Enter Selection" = "選択部分を検索に使用";
+"Jump To Selection" = "選択部分へ移動";
+"Spelling..." = "スペル...";
+"Check Spelling" = "スペルチェック";
+"Add Link..." = "リンクを追加...";
+"Attach Files..." = "ファイルを添付...";
+"Format" = "フォーマット";
+"Font" = "フォント";
+"Font Panel..." = "フォントパネル...";
+"Bold" = "ボールド";
+"Italic" = "イタリック";
+"Underline" = "アンダーライン";
+"Larger" = "大きく";
+"Smaller" = "小さく";
+"Kern" = "カーニング";
+"Use Default" = "デフォルトを使用";
+"Use None" = "使用しない";
+"Use Standard" = "標準を使用";
+"Tighten" = "詰める";
+"Loosen" = "広げる";
+"Ligature" = "リガチャ";
+"Use All" = "すべて使用";
+"Baseline" = "ベースライン";
+"Superscript" = "上付き";
+"Subscript" = "下付き";
+"Unscript" = "元に戻す";
+"Raise" = "上げる";
+"Lower" = "下げる";
+"Colors..." = "カラー...";
+"Copy Font" = "フォントをコピー";
+"Paste Font" = "フォントをペースト";
+"Text" = "テキスト";
+"Align Left" = "左揃え";
+"Center" = "中央揃え";
+"Justify" = "両端揃え";
+"Align Right" = "右揃え";
+"Show Ruler" = "ルーラを表示";
+"Copy Ruler" = "ルーラをコピー";
+"Paste Ruler" = "ルーラをペースト";
+"Make Rich Text" = "リッチテキストにする";
+"Allow Hyphenation" = "ハイフネーションを許可";
+"Wrap to Page" = "ページで折り返す";
+"Styles" = "スタイル";
+"Styles Panel..." = "スタイルパネル...";
+"Page Layout..." = "ページレイアウト...";
+"Windows" = "ウインドウ";
+"Arrange in Front" = "前面に整列";
+"Miniaturize Window" = "ウインドウを最小化";
+"Close Window" = "ウインドウを閉じる";
+"Print..." = "プリント...";
+"Services" = "サービス";
+"Hide" = "隠す";
+"Scripts" = "スクリプト";
+"Undo" = "取り消す";
+"Redo" = "やり直す";
+"Couldn't Save" = "保存できません";
+"Preferences" = "環境設定";
+"Append BOM" = "BOM を付ける";
+"Delete backup file" = "バックアップを削除";
+"Don't delete backup file" = "バックアップを残す";
+"Font name" = "フォント名";
+"Fonts" = "フォント";
+"Height:" = "高さ:";
+"Width:" = "幅:";
+"characters" = "文字";
+"lines" = "行";
+"New Document Format" = "新規書類のフォーマット";
+"Ok" = "OK";
+"Plain text" = "標準テキスト";
+"Plain Text Encoding" = "標準テキストのエンコーディング";
+"Plain text:" = "標準:";
+"Rich text" = "リッチテキスト";
+"Rich text:" = "リッチ:";
+"Save files writable" = "書き込み可能で保存";
+"Save Options" = "保存オプション";
+"Set Default" = "既定に設定";
+"Set..." = "設定...";
+"Window Size" = "ウインドウサイズ";
+"Link Panel" = "リンクパネル";
+"Remove" = "削除";
+"Set" = "設定";
+"Add" = "追加";
+"Apply" = "適用";
+"Clear" = "消去";
+"Text Styles" = "テキストスタイル";

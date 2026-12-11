@@ -9,6 +9,7 @@
   as to its fitness for any particular use.
 */
 
+#import "TELocalize.h"
 #import "Preferences.h"
 #import <Foundation/Foundation.h>
 #import <AppKit/AppKit.h>
@@ -91,6 +92,7 @@ static Preferences *sharedInstance = nil;
       NSBeep();
       return;
     }
+    TELocalize ([richTextFontNameField window]);
     [[richTextFontNameField window] setExcludedFromWindowsMenu:YES];
     [[richTextFontNameField window] setMenu:nil];
     [self updateUI];

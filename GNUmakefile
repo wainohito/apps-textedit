@@ -34,7 +34,7 @@ TextEdit_LOCALIZED_RESOURCE_FILES= \
 	FindPanel.strings \
 	Localizable.strings
 
-TextEdit_LANGUAGES= English
+TextEdit_LANGUAGES= English Japanese
 
 #
 # Source
@@ -53,6 +53,7 @@ TextEdit_HEADER_FILES= \
 
 TextEdit_OBJC_FILES= \
 	Controller.m \
+	TELocalize.m \
 	Document.m \
 	Document+scripting.m \
 	DocumentReadWrite.m \

@@ -1103,7 +1103,7 @@ static BOOL hyphenationSupported(void)
       return YES;
 
     } else {
-      NSRunAlertPanel(@"Couldn't Save",
+      NSRunAlertPanel(_(@"Couldn't Save"),
                       _(@"Couldn't save document as %@."),
                       _(@"OK"),
                       nil,

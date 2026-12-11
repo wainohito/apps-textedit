@@ -1,3 +1,4 @@
+#import "TELocalize.h"
 #import "TextView.h"
 
 @implementation TextView
@@ -8,6 +9,7 @@
     if (![NSBundle loadNibNamed:@"LinkPanel" owner:self]) {
       NSLog (@"Failed to load LinkPanel");
     }
+    TELocalize (linkPanel);
   }
   NSRange r = {0, 0};
 
