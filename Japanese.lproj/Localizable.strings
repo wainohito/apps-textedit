@@ -243,3 +243,5 @@
 "Apply" = "適用";
 "Clear" = "消去";
 "Text Styles" = "テキストスタイル";
+"Unable to open attachement" = "添付ファイルを開けません";
+"Did you save this document first?" = "先に書類を保存しましたか?";

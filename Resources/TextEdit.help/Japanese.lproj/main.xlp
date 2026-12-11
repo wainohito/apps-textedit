@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TextEdit Help: the book Help shows for TextEdit. The format is XLP;
+     see nextbsd/apps-help's README. Japanese translation, with the same
+     file names, ids and links as ../. -->
+<document>
+<header>
+  <title>TextEdit ヘルプ</title>
+</header>
+
+<chapter id="writing" name="TextEdit で書く" src="writing.xlp" keywords="new document window rich plain text ruler wrap page zoom undo 新規 書類 ウインドウ リッチテキスト 標準テキスト ルーラ 折り返し ページ 拡大 取り消す"/>
+<chapter id="opening-and-saving" name="開く、保存する、プリントする" src="files.xlp" keywords="open save revert rtf rtfd txt encoding utf-8 print page layout recent 開く 保存 戻す エンコーディング プリント ページレイアウト 最近"/>
+<chapter id="formatting" name="フォント、スタイル、書式" src="formatting.xlp" keywords="font bold italic underline colour color size align styles link attachment picture フォント ボールド イタリック 下線 色 カラー サイズ 揃え スタイル リンク 添付 画像">
+  <section id="styles" name="スタイル" src="styles.xlp" keywords="styles body header footer スタイル"/>
+</chapter>
+<chapter id="finding" name="文字の検索とスペル" src="finding.xlp" keywords="find replace search spelling 検索 置換 スペル"/>
+<chapter id="preferences" name="環境設定" src="preferences.xlp" keywords="preferences default font window size encoding backup 環境設定 デフォルト フォント ウインドウサイズ エンコーディング バックアップ"/>
+<chapter id="trouble" name="うまくいかないとき" src="trouble.xlp" keywords="error couldn't save open encoding attachment エラー 保存できない 開けない エンコーディング 添付"/>
+</document>
