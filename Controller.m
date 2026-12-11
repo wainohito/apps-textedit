@@ -11,6 +11,7 @@
   Central controller object for Edit...
 */
 
+#import "TELocalize.h"
 #import <Foundation/NSFileManager.h>
 #import <AppKit/NSApplication.h>
 
@@ -221,10 +222,10 @@
   // Add Undo/Redo to Edit menu
   NSMenu *editMenu = [[[NSApp mainMenu] itemWithTitle:@"Edit"] submenu];
   if (editMenu) {
-    NSMenuItem *undoItem = [[NSMenuItem alloc] initWithTitle:@"Undo"
+    NSMenuItem *undoItem = [[NSMenuItem alloc] initWithTitle:_(@"Undo")
                                                       action:@selector(undo:)
                                                keyEquivalent:@"z"];
-    NSMenuItem *redoItem = [[NSMenuItem alloc] initWithTitle:@"Redo"
+    NSMenuItem *redoItem = [[NSMenuItem alloc] initWithTitle:_(@"Redo")
                                                       action:@selector(redo:)
                                                keyEquivalent:@"Z"];
     [undoItem setTarget:self];
@@ -234,6 +235,9 @@
     [undoItem release];
     [redoItem release];
   }
+
+  /* After the lookups by title above: the menu is in English in Edit.gorm. */
+  TELocalize ([NSApp mainMenu]);
 }
 
 - (void) undo:(id)sender

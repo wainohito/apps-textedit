@@ -1,3 +1,4 @@
+#import "TELocalize.h"
 #import <AppKit/AppKit.h>
 #import "StylesPanel.h"
 #import "Preferences.h"
@@ -47,6 +48,7 @@ static id sharedStylesPanel = nil;
   if (! sharedStylesPanel) {
     sharedStylesPanel = [[self alloc] init];
     [NSBundle loadNibNamed:@"StylesPanel" owner:sharedStylesPanel];
+    TELocalize (((StylesPanel *)sharedStylesPanel)->panel);
   }
   return sharedStylesPanel;
 }
